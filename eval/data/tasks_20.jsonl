@@ -1,0 +1,20 @@
+{"request": "Add Stripe checkout with webhook handling for subscription status.", "actual_hours": 6.0, "similar_tasks": [{"description": "Integrate Stripe one-time checkout and webhook", "actual_hours": 5.0}, {"description": "Add PayPal payment button", "actual_hours": 3.0}]}
+{"request": "Design 3 additional mobile app screens in Figma for onboarding.", "actual_hours": 4.5, "similar_tasks": [{"description": "Design 4 mobile screens in Figma", "actual_hours": 5.5}]}
+{"request": "Build user login with JWT authentication and password reset.", "actual_hours": 8.0, "similar_tasks": [{"description": "Build user login + JWT auth and client dashboard", "actual_hours": 10.0}]}
+{"request": "Create 12 editable Instagram launch templates in Canva.", "actual_hours": 5.0, "similar_tasks": [{"description": "Design 10 reusable Instagram carousel templates in Figma", "actual_hours": 4.5}]}
+{"request": "Design a print-ready 250g coffee bag packaging dieline.", "actual_hours": 4.0, "similar_tasks": [{"description": "Create print-ready coffee bag packaging dieline", "actual_hours": 3.5}]}
+{"request": "Polish a 15-slide investor pitch deck layout and charts.", "actual_hours": 3.5, "similar_tasks": [{"description": "Polish 15-slide investor pitch deck layout and charts", "actual_hours": 3.0}]}
+{"request": "Cut 5 vertical YouTube Shorts with captions from a 15-minute video.", "actual_hours": 3.0, "similar_tasks": [{"description": "Cut 4 vertical Reels with captions from long-form video", "actual_hours": 2.5}]}
+{"request": "Build a Slack bot that queries our FastAPI RAG endpoint.", "actual_hours": 6.5, "similar_tasks": [{"description": "Build Discord bot connected to FastAPI backend", "actual_hours": 6.0}]}
+{"request": "Add Okta SAML SSO login to a React + FastAPI app.", "actual_hours": 10.0, "similar_tasks": [{"description": "Implement Google OAuth + RBAC in FastAPI", "actual_hours": 7.0}]}
+{"request": "Write 2 customer case studies based on recorded interviews.", "actual_hours": 6.0, "similar_tasks": [{"description": "Write 1 long-form SaaS customer case study", "actual_hours": 3.0}]}
+{"request": "Upload 100 additional Shopify SKUs with variants and tags.", "actual_hours": 4.0, "similar_tasks": [{"description": "Upload 50 Shopify products via CSV and clean images", "actual_hours": 2.0}]}
+{"request": "Set up 3 automated Klaviyo email flows (Welcome, Cart, Winback).", "actual_hours": 7.5, "similar_tasks": [{"description": "Configure 2 Klaviyo email flows with templates", "actual_hours": 5.0}]}
+{"request": "Add dark mode variants to 12 existing iOS Figma screens.", "actual_hours": 5.5, "similar_tasks": [{"description": "Create dark mode token set for 10 Figma screens", "actual_hours": 4.5}]}
+{"request": "Build a Power BI Marketing Attribution report page.", "actual_hours": 5.0, "similar_tasks": [{"description": "Build Power BI Revenue & Churn dashboard page", "actual_hours": 4.5}]}
+{"request": "Configure AWS ECS + GitHub Actions CI/CD for FastAPI.", "actual_hours": 7.0, "similar_tasks": [{"description": "Dockerize FastAPI app and deploy to cloud VM with CI/CD", "actual_hours": 5.5}]}
+{"request": "Design 3 custom YouTube thumbnails in Photoshop/Figma.", "actual_hours": 2.0, "similar_tasks": [{"description": "Design 4 YouTube thumbnails", "actual_hours": 2.5}]}
+{"request": "Add PDF and Excel export alongside existing CSV export.", "actual_hours": 4.0, "similar_tasks": [{"description": "Build server-side PDF invoice generator in Python", "actual_hours": 3.5}]}
+{"request": "Translate a 5-page Webflow site into Urdu with RTL layout.", "actual_hours": 8.0, "similar_tasks": [{"description": "Localize 4-page marketing site with RTL CSS support", "actual_hours": 6.5}]}
+{"request": "Run a 50-prospect cold email backlink outreach campaign.", "actual_hours": 6.0, "similar_tasks": [{"description": "Build prospect list and run 40-lead outreach sequence", "actual_hours": 5.0}]}
+{"request": "Write OpenAPI docs and quickstart guide for 6 extra endpoints.", "actual_hours": 3.5, "similar_tasks": [{"description": "Document 10 REST endpoints in OpenAPI 3.1", "actual_hours": 5.5}]}
