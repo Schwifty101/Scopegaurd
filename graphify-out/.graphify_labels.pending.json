@@ -13,5 +13,7 @@
   "11": "ScopeGuard",
   "12": "scopeguard-backend",
   "13": "ScopeGuard — Competitor Feature Audit",
-  "14": "ScopeGuard — Customer Interview & 1-Week Pilot Kit"
+  "14": "ScopeGuard — Customer Interview & 1-Week Pilot Kit",
+  "15": "build_presentation.py",
+  "16": "build_report_docx.py"
 }

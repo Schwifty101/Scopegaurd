@@ -47,4 +47,3 @@ backend/.venv/bin/python eval/eval_classification.py --no-retrieval
 backend/.venv/bin/python eval/eval_classification.py --no-verifier
 backend/.venv/bin/python eval/eval_effort.py
 ```
-# Scopegaurd

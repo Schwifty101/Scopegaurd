@@ -144,8 +144,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796049413.638992,
-    "seen": 1796049437.600991,
+    "mtime": 1796052671.4888735,
+    "seen": 1796052839.065886,
     "ast_hash": "6d70ded12547e5259211a6b4b45260e8",
     "semantic_hash": ""
   },
@@ -195,6 +195,18 @@
     "mtime": 1796052253.1743948,
     "seen": 1796052255.421623,
     "ast_hash": "71baec8e3ed06a288de1c88f1f939d66",
+    "semantic_hash": ""
+  },
+  "docs/build_presentation.py": {
+    "mtime": 1796052817.516092,
+    "seen": 1796052839.0655181,
+    "ast_hash": "8815df20e7ced7c6a7ae12ce0f0c0e15",
+    "semantic_hash": ""
+  },
+  "docs/build_report_docx.py": {
+    "mtime": 1796052818.8624065,
+    "seen": 1796052839.06552,
+    "ast_hash": "beda8ee6d00a6b40cedce59f1e9e55e1",
     "semantic_hash": ""
   },
   "frontend/package-lock.json": {
